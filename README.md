@@ -4,7 +4,9 @@
 
 CampusLink is a private student networking platform designed to connect students, encourage collaboration, and build a stronger campus community.
 
-Currently, CampusLink is integrated with **Annamacharya University student IDs only**. Access is restricted to eligible and approved students.
+Currently, CampusLink is integrated with **Annamacharya University student IDs only**. 
+
+Currently, CampusLink is exclusively available to NIAT Annamacharya University students. Registration is strictly limited to verified NIAT Annamacharya student IDs, with support for other NIAT-associated campuses planned for future updates.
 
 ## 🚀 Features
 
